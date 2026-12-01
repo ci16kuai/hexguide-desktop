@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-01T02:59:27.379Z",
+  "githubRunUrl": "https://github.com/ci16kuai/hexguide-desktop/actions/runs/46565143725",
+  "agentId": "agent_29a1151c93594fbc81dff44d9ed748c67eadc3cc7e1f406ab4",
+  "runId": "gha-46565143725-1",
+  "sessions": [
+    {
+      "task": "check-receipt",
+      "status": "completed",
+      "sessionId": "sess_09d812d36cae28e9806b0e380accb48197bf93a27e7c35be1b",
+      "turnId": "turn_09d812d36cae28e9806b0e380accbc8197a3155f387d134176",
+      "usage": null,
+      "model": "gpt-6-luna"
+    }
+  ],
+  "usage": null,
+  "outcome": "ready-to-publish"
+}
