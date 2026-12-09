@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 2,
+  "id": "7d8f848e6ce04a5fd03a89a0",
+  "title": "26.24 官网更新公告（不含经典模式）",
+  "publishedAt": "2026-12-09T11:53:54.416Z",
+  "fromVersion": "16.24.1",
+  "toVersion": "16.24.1",
+  "summary": "本公告共 42 项改动，涉及 17 位英雄、1 件装备、0 个海克斯。",
+  "scopeNote": "以国服官网正文为准，收录英雄、装备和海克斯的数值、机制与 BUG 修复；完整排除经典模式。通用、海克斯大乱斗、斗魂竞技场改动分别标注，不跨模式合并数值。近战／远程、复杂公式和无限时长按官网文字保留，不分析强弱和推荐影响。",
+  "itemCount": 1,
+  "augmentCount": 0,
+  "championCount": 17,
+  "changeCount": 42,
+  "changes": [
+    {
+      "key": "84eac6d2ea99e27ab72e11d71d99e878",
+      "kind": "champion",
+      "entityId": "Akshan",
+      "name": "影哨 阿克尚",
+      "mode": "general",
+      "label": "伤害",
+      "text": "伤害：8 / 16 / 24 / 32 / 40 (+25%攻击力) × (1 + 0.3每100%额外攻速) → 12 / 21 / 30 / 39 / 48 (+25%攻击力) × (1 + 0.3每100%额外攻速)",
+      "changeType": "adjustment",
+      "beforeText": "8 / 16 / 24 / 32 / 40 (+25%攻击力) × (1 + 0.3每100%额外攻速)",
+      "afterText": "12 / 21 / 30 / 39 / 48 (+25%攻击力) × (1 + 0.3每100%额外攻速)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/199241635508382.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png",
+      "ability": {
+        "slot": "E",
+        "name": "骄行荡寇"
+      }
+    },
+    {
+      "key": "edd685ece70646fff36977b97d112a71",
+      "kind": "champion",
+      "entityId": "Akshan",
+      "name": "影哨 阿克尚",
+      "mode": "general",
+      "label": "攻击特效与命中特效",
+      "text": "攻击特效与命中特效：25%伤害 → 30%伤害",
+      "changeType": "adjustment",
+      "beforeText": "25%伤害",
+      "afterText": "30%伤害",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/199241635508382.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png",
+      "ability": {
+        "slot": "E",
+        "name": "骄行荡寇"
+      }
+    },
+    {
+      "key": "57c5e05004d909d35444f34fb7f13a15",
+      "kind": "champion",
+      "entityId": "Akshan",
+      "name": "影哨 阿克尚",
+      "mode": "general",
+      "label": "BUG修复",
+      "text": "BUG修复：【飓风】不再无视该伤害削减",
+      "changeType": "adjustment",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/199241635508382.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png",
+      "ability": {
+        "slot": "E",
+        "name": "骄行荡寇"
+      }
+    },
+    {
+      "key": "aad7c73d612247ec849fa983f66c2d75",
+      "kind": "champion",
+      "entityId": "Akshan",
+      "name": "影哨 阿克尚",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "新增 子弹：以30%伤害触发攻击特效与命中特效 (5/6/7发子弹)",
+      "changeType": "adjustment",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/98572887830717.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png",
+      "ability": {
+        "slot": "R",
+        "name": "恩怨相抵"
+      }
+    },
+    {
+      "key": "88e8ff8289f360a81becd95f498a923a",
+      "kind": "champion",
+      "entityId": "Briar",
+      "name": "狂厄蔷薇 贝蕾亚",
+      "mode": "general",
+      "label": "伤害",
+      "text": "伤害：60 / 85 / 110 / 135 / 160 (+80%额外攻击力) (+60%法术强度) → 60 / 85 / 110 / 135 / 160 (+60%额外攻击力) (+60%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "60 / 85 / 110 / 135 / 160 (+80%额外攻击力) (+60%法术强度)",
+      "afterText": "60 / 85 / 110 / 135 / 160 (+60%额外攻击力) (+60%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/769161622574576.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Briar.png",
+      "ability": {
+        "slot": "Q",
+        "name": "冲头"
+      }
+    },
+    {
+      "key": "46f073d0c37a82d4022dd09afdb57ff7",
+      "kind": "champion",
+      "entityId": "Briar",
+      "name": "狂厄蔷薇 贝蕾亚",
+      "mode": "general",
+      "label": "墙体伤害",
+      "text": "墙体伤害：140 / 215 / 290 / 365 / 440 (+240%额外攻击力) (+240%法术强度) → 120 / 185 / 250 / 315 / 380 (+200%额外攻击力) (+240%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "140 / 215 / 290 / 365 / 440 (+240%额外攻击力) (+240%法术强度)",
+      "afterText": "120 / 185 / 250 / 315 / 380 (+200%额外攻击力) (+240%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/7285251061901.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Briar.png",
+      "ability": {
+        "slot": "E",
+        "name": "惊吼"
+      }
+    },
+    {
+      "key": "b88d2dbec9761ff84e4217a0d2ebbd49",
+      "kind": "champion",
+      "entityId": "Briar",
+      "name": "狂厄蔷薇 贝蕾亚",
+      "mode": "general",
+      "label": "最大伤害",
+      "text": "最大伤害：220 / 330 / 440 / 550 / 660 (+340%额外攻击力) (+340%法术强度) → 200 / 300 / 400 / 500 / 600 (+300%额外攻击力) (+340%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "220 / 330 / 440 / 550 / 660 (+340%额外攻击力) (+340%法术强度)",
+      "afterText": "200 / 300 / 400 / 500 / 600 (+300%额外攻击力) (+340%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/7285251061901.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Briar.png",
+      "ability": {
+        "slot": "E",
+        "name": "惊吼"
+      }
+    },
+    {
+      "key": "536b751e56396f234d45b370bf88f434",
+      "kind": "champion",
+      "entityId": "Darius",
+      "name": "诺克萨斯之手 德莱厄斯",
+      "mode": "general",
+      "label": "每层流血伤害",
+      "text": "每层流血伤害：13 - 30 (+30%额外攻击力) → 13 - 30 (+25%额外攻击力)",
+      "changeType": "adjustment",
+      "beforeText": "13 - 30 (+30%额外攻击力)",
+      "afterText": "13 - 30 (+25%额外攻击力)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/97089315033815.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Darius.png",
+      "ability": {
+        "slot": "P",
+        "name": "出血"
+      }
+    },
+    {
+      "key": "0473875f310331bc2300b933f96da303",
+      "kind": "champion",
+      "entityId": "Darius",
+      "name": "诺克萨斯之手 德莱厄斯",
+      "mode": "general",
+      "label": "最大流血伤害",
+      "text": "最大流血伤害：65 - 150 (+150%额外攻击力) → 65 - 150 (+125%额外攻击力)",
+      "changeType": "adjustment",
+      "beforeText": "65 - 150 (+150%额外攻击力)",
+      "afterText": "65 - 150 (+125%额外攻击力)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/97089315033815.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Darius.png",
+      "ability": {
+        "slot": "P",
+        "name": "出血"
+      }
+    },
+    {
+      "key": "13695e803c6d2a4979e634f900e18d67",
+      "kind": "champion",
+      "entityId": "Ekko",
+      "name": "时间刺客 艾克",
+      "mode": "general",
+      "label": "成长法力值",
+      "text": "成长法力值：70/等级 → 60/等级",
+      "changeType": "adjustment",
+      "beforeText": "70/等级",
+      "afterText": "60/等级",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png"
+    },
+    {
+      "key": "1c0469ee56dc88573c5c5abd43982399",
+      "kind": "champion",
+      "entityId": "Ekko",
+      "name": "时间刺客 艾克",
+      "mode": "general",
+      "label": "生命回复/5秒",
+      "text": "生命回复/5秒：9 + 0.9/等级 → 8 + 0.9/等级",
+      "changeType": "adjustment",
+      "beforeText": "9 + 0.9/等级",
+      "afterText": "8 + 0.9/等级",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png"
+    },
+    {
+      "key": "51a6ccc6d9b8c95eef48de352d10c0bf",
+      "kind": "champion",
+      "entityId": "Ivern",
+      "name": "翠神 艾翁",
+      "mode": "general",
+      "label": "法术强度收益率",
+      "text": "法术强度收益率：70% → 80%",
+      "changeType": "adjustment",
+      "beforeText": "70%",
+      "afterText": "80%",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/22201685921697.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ivern.png",
+      "ability": {
+        "slot": "Q",
+        "name": "根深敌固"
+      }
+    },
+    {
+      "key": "1a35ee759a780a64804c7e34f598b119",
+      "kind": "champion",
+      "entityId": "Ivern",
+      "name": "翠神 艾翁",
+      "mode": "general",
+      "label": "自身攻击特效伤害",
+      "text": "自身攻击特效伤害：20 / 27.5 / 35 / 42.5 / 50 + 20%法术强度 → 20 / 30 / 40 / 50 / 60 + 30%法术强度",
+      "changeType": "adjustment",
+      "beforeText": "20 / 27.5 / 35 / 42.5 / 50 + 20%法术强度",
+      "afterText": "20 / 30 / 40 / 50 / 60 + 30%法术强度",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/954611605605366.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ivern.png",
+      "ability": {
+        "slot": "W",
+        "name": "揠苗助攻"
+      }
+    },
+    {
+      "key": "6441284230c92d29782114896358e879",
+      "kind": "champion",
+      "entityId": "Ivern",
+      "name": "翠神 艾翁",
+      "mode": "general",
+      "label": "护盾值",
+      "text": "护盾值：75 / 115 / 155 / 195 / 235 + 50%法术强度 → 75 / 110 / 145 / 180 / 215 + 60%法术强度",
+      "changeType": "adjustment",
+      "beforeText": "75 / 115 / 155 / 195 / 235 + 50%法术强度",
+      "afterText": "75 / 110 / 145 / 180 / 215 + 60%法术强度",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/373881316929433.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ivern.png",
+      "ability": {
+        "slot": "E",
+        "name": "种豆得瓜"
+      }
+    },
+    {
+      "key": "a97a697e53eaf11bfa264127e95ec014",
+      "kind": "champion",
+      "entityId": "Kaisa",
+      "name": "虚空之女 卡莎",
+      "mode": "general",
+      "label": "伤害",
+      "text": "伤害：40 / 55 / 70 / 85 / 100 (+55%额外攻击力) (+20%法术强度) → 35 / 50 / 65 / 80 / 95 (+55%额外攻击力) (+15%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "40 / 55 / 70 / 85 / 100 (+55%额外攻击力) (+20%法术强度)",
+      "afterText": "35 / 50 / 65 / 80 / 95 (+55%额外攻击力) (+15%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/901051743821585.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png",
+      "ability": {
+        "slot": "Q",
+        "name": "艾卡西亚暴雨"
+      }
+    },
+    {
+      "key": "64e0df7373d135773396b8e7a7b38ede",
+      "kind": "champion",
+      "entityId": "Kaisa",
+      "name": "虚空之女 卡莎",
+      "mode": "general",
+      "label": "未进化版 单体最高伤害",
+      "text": "未进化版 单体最高伤害：90 / 123.75 / 157.5 / 191.25 / 225 (+123.75%额外攻击力) (+45%法术强度) → 78.75 / 112.5 / 146.25 / 180 / 213.75 (+123.75%额外攻击力) (+33.75%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "90 / 123.75 / 157.5 / 191.25 / 225 (+123.75%额外攻击力) (+45%法术强度)",
+      "afterText": "78.75 / 112.5 / 146.25 / 180 / 213.75 (+123.75%额外攻击力) (+33.75%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/901051743821585.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png",
+      "ability": {
+        "slot": "Q",
+        "name": "艾卡西亚暴雨"
+      }
+    },
+    {
+      "key": "3d0551be8cffdf018572f3ae5c91139c",
+      "kind": "champion",
+      "entityId": "Kaisa",
+      "name": "虚空之女 卡莎",
+      "mode": "general",
+      "label": "进化版 单体最高伤害",
+      "text": "进化版 单体最高伤害：150 / 206.25 / 262.5 / 318.75 / 375 (+206.25%额外攻击力) (+75%法术强度) → 131.25 / 187.5 / 243.75 / 300 / 356.25 (+206.25%额外攻击力) (+56.25%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "150 / 206.25 / 262.5 / 318.75 / 375 (+206.25%额外攻击力) (+75%法术强度)",
+      "afterText": "131.25 / 187.5 / 243.75 / 300 / 356.25 (+206.25%额外攻击力) (+56.25%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/901051743821585.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png",
+      "ability": {
+        "slot": "Q",
+        "name": "艾卡西亚暴雨"
+      }
+    },
+    {
+      "key": "c257f6204d562f44e38426a8a3c3157e",
+      "kind": "champion",
+      "entityId": "Kennen",
+      "name": "狂暴之心 凯南",
+      "mode": "general",
+      "label": "攻速时长",
+      "text": "攻速时长：4 → 5",
+      "changeType": "adjustment",
+      "beforeText": "4",
+      "afterText": "5",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/176831253648951.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kennen.png",
+      "ability": {
+        "slot": "E",
+        "name": "奥义！雷铠"
+      }
+    },
+    {
+      "key": "1e41d9939d78641f34841449407a8ba4",
+      "kind": "champion",
+      "entityId": "Kennen",
+      "name": "狂暴之心 凯南",
+      "mode": "general",
+      "label": "攻击速度增益",
+      "text": "攻击速度增益：50 / 60 / 70 / 80 / 90% → 50 / 65 / 80 / 95 / 110%",
+      "changeType": "adjustment",
+      "beforeText": "50 / 60 / 70 / 80 / 90%",
+      "afterText": "50 / 65 / 80 / 95 / 110%",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/176831253648951.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kennen.png",
+      "ability": {
+        "slot": "E",
+        "name": "奥义！雷铠"
+      }
+    },
+    {
+      "key": "81e52bdd4fa6b52c2c5a62ea065626cf",
+      "kind": "champion",
+      "entityId": "Kennen",
+      "name": "狂暴之心 凯南",
+      "mode": "general",
+      "label": "每次命中的伤害",
+      "text": "每次命中的伤害：40 / 80 / 120 → 50 / 85 / 120",
+      "changeType": "adjustment",
+      "beforeText": "40 / 80 / 120",
+      "afterText": "50 / 85 / 120",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/133551652212090.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kennen.png",
+      "ability": {
+        "slot": "R",
+        "name": "秘奥义！万雷天牢引"
+      }
+    },
+    {
+      "key": "bd3ec8cefe52b758cca16f6b9cb7eb12",
+      "kind": "champion",
+      "entityId": "Kennen",
+      "name": "狂暴之心 凯南",
+      "mode": "general",
+      "label": "最大伤害",
+      "text": "最大伤害：300 / 600 / 900 → 375 / 637.5 / 900",
+      "changeType": "adjustment",
+      "beforeText": "300 / 600 / 900",
+      "afterText": "375 / 637.5 / 900",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/133551652212090.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kennen.png",
+      "ability": {
+        "slot": "R",
+        "name": "秘奥义！万雷天牢引"
+      }
+    },
+    {
+      "key": "5881b35571ae7ef90c36e1ade82b70d0",
+      "kind": "champion",
+      "entityId": "Leona",
+      "name": "曙光女神 蕾欧娜",
+      "mode": "general",
+      "label": "护甲",
+      "text": "护甲：43 → 38",
+      "changeType": "adjustment",
+      "beforeText": "43",
+      "afterText": "38",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leona.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leona.png"
+    },
+    {
+      "key": "c169f7b5dc5fd06248858ceef046099e",
+      "kind": "champion",
+      "entityId": "Neeko",
+      "name": "万花通灵 妮蔻",
+      "mode": "general",
+      "label": "攻击速度收益率",
+      "text": "攻击速度收益率：0.67 → 0.7",
+      "changeType": "adjustment",
+      "beforeText": "0.67",
+      "afterText": "0.7",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Neeko.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Neeko.png"
+    },
+    {
+      "key": "623e4dfbc5109720f979d9f7ef19e2d7",
+      "kind": "champion",
+      "entityId": "Neeko",
+      "name": "万花通灵 妮蔻",
+      "mode": "general",
+      "label": "附带伤害",
+      "text": "附带伤害：30 / 65 / 100 / 135 / 170 (+60%法术强度) → 30 / 65 / 100 / 135 / 170 (+60%法术强度) (+30%额外攻击力)",
+      "changeType": "adjustment",
+      "beforeText": "30 / 65 / 100 / 135 / 170 (+60%法术强度)",
+      "afterText": "30 / 65 / 100 / 135 / 170 (+60%法术强度) (+30%额外攻击力)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/943301311749975.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Neeko.png",
+      "ability": {
+        "slot": "W",
+        "name": "两生花影"
+      }
+    },
+    {
+      "key": "2c631e043eaa8502db45b92f7d44e4ff",
+      "kind": "champion",
+      "entityId": "Neeko",
+      "name": "万花通灵 妮蔻",
+      "mode": "general",
+      "label": "禁锢最短持续时间",
+      "text": "禁锢最短持续时间：0.7 / 0.9 / 1.1 / 1.3 / 1.5秒 → 0.9 / 1.1 / 1.3 / 1.5 / 1.7秒",
+      "changeType": "adjustment",
+      "beforeText": "0.7 / 0.9 / 1.1 / 1.3 / 1.5秒",
+      "afterText": "0.9 / 1.1 / 1.3 / 1.5 / 1.7秒",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/530491410018586.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Neeko.png",
+      "ability": {
+        "slot": "E",
+        "name": "缠结倒刺"
+      }
+    },
+    {
+      "key": "d563e5f3fe4ed26580e63dcf6ba32a94",
+      "kind": "champion",
+      "entityId": "Nocturne",
+      "name": "永恒梦魇 魔腾",
+      "mode": "general",
+      "label": "成长攻击力",
+      "text": "成长攻击力：2.6 → 3",
+      "changeType": "adjustment",
+      "beforeText": "2.6",
+      "afterText": "3",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png"
+    },
+    {
+      "key": "e8d98cc0e92dd29faff7d3ca8217dc47",
+      "kind": "champion",
+      "entityId": "Nocturne",
+      "name": "永恒梦魇 魔腾",
+      "mode": "general",
+      "label": "成长护甲",
+      "text": "成长护甲：4.2 → 4.6",
+      "changeType": "adjustment",
+      "beforeText": "4.2",
+      "afterText": "4.6",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png"
+    },
+    {
+      "key": "0f14122da981bb66f0914039d82859ec",
+      "kind": "champion",
+      "entityId": "Nocturne",
+      "name": "永恒梦魇 魔腾",
+      "mode": "general",
+      "label": "成长魔法抗性",
+      "text": "成长魔法抗性：1.55 → 2.05",
+      "changeType": "adjustment",
+      "beforeText": "1.55",
+      "afterText": "2.05",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nocturne.png"
+    },
+    {
+      "key": "c5efe4c9a86d838e2638e9ce0d1bd8db",
+      "kind": "champion",
+      "entityId": "Rumble",
+      "name": "机械公敌 兰博",
+      "mode": "general",
+      "label": "每0.25秒伤害",
+      "text": "每0.25秒伤害：30 / 50 / 70 (+10%法术强度) → 30 / 50 / 70 (+12%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "30 / 50 / 70 (+10%法术强度)",
+      "afterText": "30 / 50 / 70 (+12%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/65872473180609.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Rumble.png",
+      "ability": {
+        "slot": "R",
+        "name": "恒温灼烧"
+      }
+    },
+    {
+      "key": "cde2105dcc60f9bcd2d442f0e52565d6",
+      "kind": "champion",
+      "entityId": "Rumble",
+      "name": "机械公敌 兰博",
+      "mode": "general",
+      "label": "最大伤害",
+      "text": "最大伤害：600 / 1000 / 1400 (+200%法术强度) → 600 / 1000 / 1400 (+240%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "600 / 1000 / 1400 (+200%法术强度)",
+      "afterText": "600 / 1000 / 1400 (+240%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/65872473180609.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Rumble.png",
+      "ability": {
+        "slot": "R",
+        "name": "恒温灼烧"
+      }
+    },
+    {
+      "key": "b49b4104a331c123ddcb3ee30f52f234",
+      "kind": "champion",
+      "entityId": "Ryze",
+      "name": "符文法师 瑞兹",
+      "mode": "general",
+      "label": "法术强度收益率",
+      "text": "法术强度收益率：55% → 60%",
+      "changeType": "adjustment",
+      "beforeText": "55%",
+      "afterText": "60%",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/484361539981766.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ryze.png",
+      "ability": {
+        "slot": "Q",
+        "name": "超负荷"
+      }
+    },
+    {
+      "key": "06eb18ab5555243f700c82c6e33a196a",
+      "kind": "champion",
+      "entityId": "Ryze",
+      "name": "符文法师 瑞兹",
+      "mode": "general",
+      "label": "法术强度收益率",
+      "text": "法术强度收益率：50% → 60%",
+      "changeType": "adjustment",
+      "beforeText": "50%",
+      "afterText": "60%",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/18345309352250.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ryze.png",
+      "ability": {
+        "slot": "E",
+        "name": "法术涌动"
+      }
+    },
+    {
+      "key": "6db592604b1aea8835ab01f7035f4f74",
+      "kind": "champion",
+      "entityId": "Shaco",
+      "name": "恶魔小丑 萨科",
+      "mode": "general",
+      "label": "双面毒刃 额外伤害",
+      "text": "双面毒刃 额外伤害：15 - 50 + 10%法术强度 → 15 - 30 + 10%法术强度 + 10%额外攻击力",
+      "changeType": "adjustment",
+      "beforeText": "15 - 50 + 10%法术强度",
+      "afterText": "15 - 30 + 10%法术强度 + 10%额外攻击力",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/86850861879266.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Shaco.png",
+      "ability": {
+        "slot": "P",
+        "name": "背刺"
+      }
+    },
+    {
+      "key": "3cecf32e130bba457de9ae85f0e49164",
+      "kind": "champion",
+      "entityId": "Shaco",
+      "name": "恶魔小丑 萨科",
+      "mode": "general",
+      "label": "多个目标法术强度收益率",
+      "text": "多个目标法术强度收益率：12% → 10%",
+      "changeType": "adjustment",
+      "beforeText": "12%",
+      "afterText": "10%",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/84363484958255.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Shaco.png",
+      "ability": {
+        "slot": "W",
+        "name": "惊吓魔盒"
+      }
+    },
+    {
+      "key": "8e1b44250ba64ac520246f6b29e4a840",
+      "kind": "champion",
+      "entityId": "Shaco",
+      "name": "恶魔小丑 萨科",
+      "mode": "general",
+      "label": "单个目标法术强度收益率",
+      "text": "单个目标法术强度收益率：18% → 15%",
+      "changeType": "adjustment",
+      "beforeText": "18%",
+      "afterText": "15%",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/84363484958255.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Shaco.png",
+      "ability": {
+        "slot": "W",
+        "name": "惊吓魔盒"
+      }
+    },
+    {
+      "key": "1053cde249b8bebb564b290bc4dec714",
+      "kind": "champion",
+      "entityId": "Vayne",
+      "name": "暗夜猎手 薇恩",
+      "mode": "general",
+      "label": "额外伤害",
+      "text": "额外伤害：75 / 85 / 95 / 105 / 115%攻击力 (+50%法术强度) → 85 / 95 / 105 / 115 / 125%攻击力 (+50%法术强度)",
+      "changeType": "adjustment",
+      "beforeText": "75 / 85 / 95 / 105 / 115%攻击力 (+50%法术强度)",
+      "afterText": "85 / 95 / 105 / 115 / 125%攻击力 (+50%法术强度)",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/78528885299012.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vayne.png",
+      "ability": {
+        "slot": "Q",
+        "name": "闪避突袭"
+      }
+    },
+    {
+      "key": "ab2412ceb9ab471c6e24449abc7b69c2",
+      "kind": "champion",
+      "entityId": "MonkeyKing",
+      "name": "齐天大圣 孙悟空",
+      "mode": "general",
+      "label": "分身伤害",
+      "text": "分身伤害：40 / 45 / 50 / 55 / 60% → 35 / 40 / 45 / 50 / 55%",
+      "changeType": "adjustment",
+      "beforeText": "40 / 45 / 50 / 55 / 60%",
+      "afterText": "35 / 40 / 45 / 50 / 55%",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/632701460108028.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MonkeyKing.png",
+      "ability": {
+        "slot": "W",
+        "name": "真假猴王"
+      }
+    },
+    {
+      "key": "c161ce868d700fc1f876f4cde2956244",
+      "kind": "champion",
+      "entityId": "MonkeyKing",
+      "name": "齐天大圣 孙悟空",
+      "mode": "general",
+      "label": "冷却时间",
+      "text": "冷却时间：130 / 110 / 90 → 130 / 120 / 110",
+      "changeType": "adjustment",
+      "beforeText": "130 / 110 / 90",
+      "afterText": "130 / 120 / 110",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/3433889501293.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MonkeyKing.png",
+      "ability": {
+        "slot": "R",
+        "name": "大闹天宫"
+      }
+    },
+    {
+      "key": "8f1baf69a5c3c5719ef90d546e980f6b",
+      "kind": "champion",
+      "entityId": "Xayah",
+      "name": "逆羽 霞",
+      "mode": "general",
+      "label": "成长攻击力",
+      "text": "成长攻击力：3.5/等级 → 3/等级",
+      "changeType": "adjustment",
+      "beforeText": "3.5/等级",
+      "afterText": "3/等级",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Xayah.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Xayah.png"
+    },
+    {
+      "key": "1053fae003d1142174480efc94627c21",
+      "kind": "champion",
+      "entityId": "Ziggs",
+      "name": "爆破鬼才 吉格斯",
+      "mode": "general",
+      "label": "法力值",
+      "text": "法力值：480 + 23.5/等级 → 420 + 40/等级",
+      "changeType": "adjustment",
+      "beforeText": "480 + 23.5/等级",
+      "afterText": "420 + 40/等级",
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ziggs.png",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ziggs.png"
+    },
+    {
+      "key": "e5cfe4f6b4cf562c2674bc96195052aa",
+      "kind": "champion",
+      "entityId": "Ziggs",
+      "name": "爆破鬼才 吉格斯",
+      "mode": "general",
+      "label": "基础伤害",
+      "text": "基础伤害：70 / 105 / 140 / 175 / 210 → 70 / 115 / 160 / 205 / 250",
+      "changeType": "adjustment",
+      "beforeText": "70 / 105 / 140 / 175 / 210",
+      "afterText": "70 / 115 / 160 / 205 / 250",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/5277335243009.jpg",
+      "championIcon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ziggs.png",
+      "ability": {
+        "slot": "W",
+        "name": "定点爆破"
+      }
+    },
+    {
+      "key": "51e2b2cc018154329dc36739ed789ea3",
+      "kind": "item",
+      "entityId": "6662",
+      "name": "冰脉护手",
+      "mode": "general",
+      "label": "技能急速",
+      "text": "技能急速：15 → 20",
+      "changeType": "adjustment",
+      "beforeText": "15",
+      "afterText": "20",
+      "icon": "https://ossweb-img.qq.com/upload/webplat/info/lol/20261209/89926157837832.jpg"
+    }
+  ],
+  "sources": [
+    {
+      "name": "英雄联盟国服官网原文",
+      "url": "https://lol.qq.com/gicp/news/410/37104441.html",
+      "sha256": "59b002a6c9979d6dbb1677ed6fd61988aa6bb3d71722cbd3f4b7f16eeb01f0d9"
+    }
+  ],
+  "official": {
+    "date": "2026-12-09",
+    "title": "26.24版本更新公告",
+    "url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "sha256": "59b002a6c9979d6dbb1677ed6fd61988aa6bb3d71722cbd3f4b7f16eeb01f0d9"
+  },
+  "supersedes": []
+}

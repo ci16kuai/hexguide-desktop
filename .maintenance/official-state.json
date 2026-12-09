@@ -28,6 +28,13 @@
       "articleId": "627bbc903b04ee8cca75b08f",
       "factsHash": "4d81b9e88c9c01b72040b05b1026b26e5cf5d7b8eb9d911998b212add9456b9d",
       "checkedAt": "2026-12-03T08:05:16.553Z"
+    },
+    "https://lol.qq.com/gicp/news/410/37104441.html": {
+      "version": "16.24.1",
+      "kind": "patch",
+      "articleId": "7d8f848e6ce04a5fd03a89a0",
+      "factsHash": "a7bba83681fb128b260da51cc72ffdd4728787bd389bb835abe8d518140172aa",
+      "checkedAt": "2026-12-09T11:53:54.416Z"
     }
   }
 }

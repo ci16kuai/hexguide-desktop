@@ -1,8 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": "f406f1e4794ad86ad159a203bb2983f7d3dad921c2c5f564700ccd2f4dd2808e",
-  "publishedAt": "2026-11-18T20:50:47.478Z",
+  "revision": "b76fc736038a0d127f222e6e42e7046c4fa6061c6246daf0303b721736bdddde",
+  "publishedAt": "2026-12-09T11:53:54.416Z",
   "entries": [
+    {
+      "id": "7d8f848e6ce04a5fd03a89a0",
+      "sha256": "a9c1dbefe51a42aec1c4cafb6c1c4b3f9e753fea0eea380420859c936da60f04",
+      "title": "26.24 官网更新公告（不含经典模式）",
+      "publishedAt": "2026-12-09T11:53:54.416Z",
+      "fromVersion": "16.24.1",
+      "toVersion": "16.24.1",
+      "itemCount": 1,
+      "augmentCount": 0,
+      "changeCount": 42,
+      "championCount": 17,
+      "format": 2,
+      "supersedes": [],
+      "sourceUrl": "https://lol.qq.com/gicp/news/410/37104441.html"
+    },
     {
       "id": "627bbc903b04ee8cca75b08f",
       "sha256": "7c35a22415ef3cdf26c537e252c28c5fbd70c8827a95777403fccb1dc47d065a",

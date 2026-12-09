@@ -1,43 +1,44 @@
 {
-  "checkedAt": "2026-12-03T08:05:16.553Z",
-  "fromVersion": "16.23.1",
-  "toVersion": "16.23.1",
-  "changeCount": 0,
-  "warnings": [
-    {
-      "kind": "item",
-      "name": "斗魂竞技场 全局增益",
-      "reason": "官网及当前资源未提供可确认的对应图标。"
-    }
-  ],
+  "checkedAt": "2026-12-09T11:53:54.416Z",
+  "fromVersion": "16.24.1",
+  "toVersion": "16.24.1",
+  "changeCount": 42,
+  "warnings": [],
   "sourceType": "official-cn",
   "sources": [
     {
-      "url": "https://lol.qq.com/gicp/news/410/37102797.html",
-      "date": "2026-11-18",
-      "articleId": "627bbc903b04ee8cca75b08f",
-      "changeCount": 62
+      "url": "https://lol.qq.com/gicp/news/410/37104441.html",
+      "date": "2026-12-09",
+      "articleId": "7d8f848e6ce04a5fd03a89a0",
+      "changeCount": 42
     }
   ],
-  "excludedClassicBlocks": 35,
+  "excludedClassicBlocks": 15,
   "sectionCounts": {
-    "英雄": 25,
-    "装备": 2,
-    "海克斯大乱斗": 7,
-    "斗魂竞技场": 27,
-    "BUG修复及品质级改动": 1
+    "英雄": 41,
+    "装备": 1
   },
-  "announcementIds": [],
-  "reused": true,
+  "announcementIds": [
+    "7d8f848e6ce04a5fd03a89a0"
+  ],
+  "formatting": [
+    {
+      "sourceUrl": "https://lol.qq.com/gicp/news/410/37104441.html",
+      "processedCount": 42,
+      "summary": "已处理提供的全部42条通用模式英雄与装备更新条目。"
+    }
+  ],
+  "announcementId": "7d8f848e6ce04a5fd03a89a0",
+  "reused": false,
   "agent": {
     "agentId": "agent_29a1151c93594fbc81dff44d9ed748c67eadc3cc7e1f406ab4",
-    "runId": "gha-47063335207-1",
+    "runId": "gha-48296011320-1",
     "sessions": [
       {
-        "task": "check-receipt",
+        "task": "official-format",
         "status": "completed",
-        "sessionId": "sess_0488df52928838a2806b1122c0960881939365be87aad6013b",
-        "turnId": "turn_0488df52928838a2806b1122c096108193be8e0b2d18697bb9",
+        "sessionId": "sess_008e34396d58d7ff806b1941580d6481968ca997fc478ca6f5",
+        "turnId": "turn_008e34396d58d7ff806b1941580d708196a16ac1b82445e163",
         "usage": null,
         "model": "gpt-6-luna"
       }
