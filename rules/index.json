@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "clientPatch": "16.23",
-  "sha256": "0f1c651a051a0d5266556edf6b4eab1340331bd7239cd3aa41dd6df7a621ae57",
-  "updatedAt": "2026-11-19T15:41:07.891440+00:00",
-  "announcementRevision": "1123884c42431a007bab8cee3d7fefbd0b2b09a8b409cc476b6970bbceeab7e7"
+  "clientPatch": "16.24",
+  "sha256": "f0ea8d0d2c3799ab1cd6c58e672fd707143c95926c90833681d67f5f540e8012",
+  "updatedAt": "2026-12-09T11:54:15.319179+00:00",
+  "announcementRevision": "dce8cbeedf8e0d2244044f3dd53f79352f66a6676c72c3c0feb13835c2f7b2cb"
 }
