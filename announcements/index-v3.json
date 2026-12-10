@@ -1,8 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": "b76fc736038a0d127f222e6e42e7046c4fa6061c6246daf0303b721736bdddde",
-  "publishedAt": "2026-12-09T11:53:54.416Z",
+  "revision": "49be071a4b3a5ea52471d2616f34d45ab286e38faf38b98e0ff24ecad7d70197",
+  "publishedAt": "2026-12-10T23:22:55.438Z",
   "entries": [
+    {
+      "id": "22863cd07142d2c89af0abe3",
+      "sha256": "75d04da41d6d536defb5b703195578c5bfe5b7cab799e25b575fc13fa9bfd65f",
+      "title": "2026年12月10日 不停机更新公告（不含经典模式）",
+      "publishedAt": "2026-12-10T23:22:55.438Z",
+      "fromVersion": "16.24.1",
+      "toVersion": "16.24.1",
+      "itemCount": 1,
+      "augmentCount": 0,
+      "changeCount": 9,
+      "championCount": 0,
+      "format": 2,
+      "supersedes": [],
+      "sourceUrl": "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157"
+    },
     {
       "id": "7d8f848e6ce04a5fd03a89a0",
       "sha256": "a9c1dbefe51a42aec1c4cafb6c1c4b3f9e753fea0eea380420859c936da60f04",

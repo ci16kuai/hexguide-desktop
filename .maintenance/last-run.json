@@ -1,9 +1,55 @@
 {
-  "checkedAt": "2026-12-10T03:30:30.343Z",
+  "checkedAt": "2026-12-10T23:22:55.438Z",
   "fromVersion": "16.24.1",
   "toVersion": "16.24.1",
-  "changeCount": 0,
-  "warnings": [],
+  "changeCount": 9,
+  "warnings": [
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    },
+    {
+      "kind": "item",
+      "name": "BUG修复",
+      "reason": "官网及当前资源未提供可确认的对应图标。"
+    }
+  ],
   "sourceType": "official-cn",
   "sources": [
     {
@@ -11,24 +57,41 @@
       "date": "2026-12-09",
       "articleId": "7d8f848e6ce04a5fd03a89a0",
       "changeCount": 42
+    },
+    {
+      "url": "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157",
+      "date": "2026-12-10",
+      "articleId": "22863cd07142d2c89af0abe3",
+      "changeCount": 9
     }
   ],
   "excludedClassicBlocks": 15,
   "sectionCounts": {
     "英雄": 41,
-    "装备": 1
+    "装备": 1,
+    "": 9
   },
-  "announcementIds": [],
-  "reused": true,
+  "announcementIds": [
+    "22863cd07142d2c89af0abe3"
+  ],
+  "formatting": [
+    {
+      "sourceUrl": "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157",
+      "processedCount": 9,
+      "summary": "已逐条整理并处理提供的9条通用BUG修复公告。"
+    }
+  ],
+  "announcementId": "22863cd07142d2c89af0abe3",
+  "reused": false,
   "agent": {
     "agentId": "agent_29a1151c93594fbc81dff44d9ed748c67eadc3cc7e1f406ab4",
-    "runId": "gha-48464821646-1",
+    "runId": "gha-48671734356-1",
     "sessions": [
       {
-        "task": "check-receipt",
+        "task": "official-format",
         "status": "completed",
-        "sessionId": "sess_084577d20974e6fd806b1a1cdaad50819797d4693f7f216f9c",
-        "turnId": "turn_084577d20974e6fd806b1a1cdaad58819780161c1374a7cbf5",
+        "sessionId": "sess_09d9998bcff172c9806b1b34530b588195b7a660e01561e5a0",
+        "turnId": "turn_09d9998bcff172c9806b1b34530b648195abf64dc2c8db90b1",
         "usage": null,
         "model": "gpt-6-luna"
       }

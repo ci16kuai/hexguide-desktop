@@ -34,7 +34,14 @@
       "kind": "patch",
       "articleId": "7d8f848e6ce04a5fd03a89a0",
       "factsHash": "a7bba83681fb128b260da51cc72ffdd4728787bd389bb835abe8d518140172aa",
-      "checkedAt": "2026-12-10T03:30:30.343Z"
+      "checkedAt": "2026-12-10T23:22:55.438Z"
+    },
+    "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157": {
+      "version": "16.24.1",
+      "kind": "hotfix",
+      "articleId": "22863cd07142d2c89af0abe3",
+      "factsHash": "a9fc9f7087465fdd7f26827294a2fcf7fa7428179f549fd1e53ed3e30ea85716",
+      "checkedAt": "2026-12-10T23:22:55.438Z"
     }
   }
 }

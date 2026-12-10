@@ -606,6 +606,19 @@
         "Ziggs": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ziggs.png"
       },
       "updatedAt": "2026-12-10T03:30:30.343Z"
+    },
+    {
+      "id": "22863cd07142d2c89af0abe3",
+      "sha256": "75d04da41d6d536defb5b703195578c5bfe5b7cab799e25b575fc13fa9bfd65f",
+      "icons": {},
+      "official": {
+        "date": "2026-12-10",
+        "title": "2026年12月10日 不停机更新公告",
+        "url": "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157",
+        "sha256": "e8bab5ba2051817342443e49ec4ff0ffbae9d8d0b18aeec492c508c4820a2119"
+      },
+      "portraits": {},
+      "updatedAt": "2026-12-10T23:22:55.438Z"
     }
   ]
 }

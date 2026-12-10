@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "id": "22863cd07142d2c89af0abe3",
+  "title": "2026年12月10日 不停机更新公告（不含经典模式）",
+  "publishedAt": "2026-12-10T23:22:55.438Z",
+  "fromVersion": "16.24.1",
+  "toVersion": "16.24.1",
+  "summary": "本公告共 9 项改动，涉及 0 位英雄、1 件装备、0 个海克斯。",
+  "scopeNote": "以国服官网正文为准，收录英雄、装备和海克斯的数值、机制与 BUG 修复；完整排除经典模式。通用、海克斯大乱斗、斗魂竞技场改动分别标注，不跨模式合并数值。近战／远程、复杂公式和无限时长按官网文字保留，不分析强弱和推荐影响。",
+  "itemCount": 1,
+  "augmentCount": 0,
+  "championCount": 0,
+  "changeCount": 9,
+  "changes": [
+    {
+      "key": "3837cc595030b8883a0f8f703dbc6e5c",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "镜像大军中的【娑娜】现在可以正常施放技能[1]",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "c4c40cbd4e8d8c3c7613748506c5ef0e",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "【破舰者】不再因【海之歌】乐器丢失加成",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "b376c8351f689c101b20754583fdf5ad",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "【奥拉夫】在阵亡时现在会正确触发敌方队伍【五杀乐队】的【恶鬼】召唤",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "778c6728da61f05ed3fc3c9b79bd11c7",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "【巴德】的木灵在飞行途中不再能被出售",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "215277e65337ac6f1a1bd5c9910745d3",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "双人作战中，你的搭档不再能替你解锁【厄斐琉斯】",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "d547549f47648c3c87296b99fc66aa4a",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "【光明版泰坦的坚决】现在会在满层时正确提供30%最大生命值",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "409a1c8ef628ed36e0632c9f41fe9c4d",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "【光明版斯特拉克的挑战护手】现在会正确地在6秒内衰减，而非4秒",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "5b188b9c62dc28bf06ce838ae79479fb",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "携带【鱼骨头】的弈子不再因处于不可被普攻选取状态的弈子而陷入混乱",
+      "changeType": "adjustment"
+    },
+    {
+      "key": "cffc21ae0dcc8ed9e4453815e7be8c16",
+      "kind": "item",
+      "entityId": "official-63f1facc66ae9e8a",
+      "name": "BUG修复",
+      "mode": "general",
+      "label": "其他改动",
+      "text": "在【奎桑提】施放技能途中被嘲讽的罕见情况下，他不再导致弈子最终处于一个与其实际位置不一致的格子中，进而导致其他弈子出现异常，无法攻击任何单位。[2]",
+      "changeType": "adjustment"
+    }
+  ],
+  "sources": [
+    {
+      "name": "英雄联盟国服官网原文",
+      "url": "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157",
+      "sha256": "e8bab5ba2051817342443e49ec4ff0ffbae9d8d0b18aeec492c508c4820a2119"
+    }
+  ],
+  "official": {
+    "date": "2026-12-10",
+    "title": "2026年12月10日 不停机更新公告",
+    "url": "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157",
+    "sha256": "e8bab5ba2051817342443e49ec4ff0ffbae9d8d0b18aeec492c508c4820a2119"
+  },
+  "supersedes": []
+}
