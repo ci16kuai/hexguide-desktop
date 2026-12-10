@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-09T11:53:54.416Z",
+  "checkedAt": "2026-12-10T03:30:30.343Z",
   "fromVersion": "16.24.1",
   "toVersion": "16.24.1",
-  "changeCount": 42,
+  "changeCount": 0,
   "warnings": [],
   "sourceType": "official-cn",
   "sources": [
@@ -18,27 +18,17 @@
     "英雄": 41,
     "装备": 1
   },
-  "announcementIds": [
-    "7d8f848e6ce04a5fd03a89a0"
-  ],
-  "formatting": [
-    {
-      "sourceUrl": "https://lol.qq.com/gicp/news/410/37104441.html",
-      "processedCount": 42,
-      "summary": "已处理提供的全部42条通用模式英雄与装备更新条目。"
-    }
-  ],
-  "announcementId": "7d8f848e6ce04a5fd03a89a0",
-  "reused": false,
+  "announcementIds": [],
+  "reused": true,
   "agent": {
     "agentId": "agent_29a1151c93594fbc81dff44d9ed748c67eadc3cc7e1f406ab4",
-    "runId": "gha-48296011320-1",
+    "runId": "gha-48464821646-1",
     "sessions": [
       {
-        "task": "official-format",
+        "task": "check-receipt",
         "status": "completed",
-        "sessionId": "sess_008e34396d58d7ff806b1941580d6481968ca997fc478ca6f5",
-        "turnId": "turn_008e34396d58d7ff806b1941580d708196a16ac1b82445e163",
+        "sessionId": "sess_084577d20974e6fd806b1a1cdaad50819797d4693f7f216f9c",
+        "turnId": "turn_084577d20974e6fd806b1a1cdaad58819780161c1374a7cbf5",
         "usage": null,
         "model": "gpt-6-luna"
       }
