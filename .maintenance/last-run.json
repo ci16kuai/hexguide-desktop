@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-10T23:22:55.438Z",
+  "checkedAt": "2026-12-11T15:38:37.285Z",
   "fromVersion": "16.24.1",
   "toVersion": "16.24.1",
-  "changeCount": 9,
+  "changeCount": 0,
   "warnings": [
     {
       "kind": "item",
@@ -71,27 +71,17 @@
     "装备": 1,
     "": 9
   },
-  "announcementIds": [
-    "22863cd07142d2c89af0abe3"
-  ],
-  "formatting": [
-    {
-      "sourceUrl": "https://lol.qq.com/news/detail.shtml?docid=1228742056498266157",
-      "processedCount": 9,
-      "summary": "已逐条整理并处理提供的9条通用BUG修复公告。"
-    }
-  ],
-  "announcementId": "22863cd07142d2c89af0abe3",
-  "reused": false,
+  "announcementIds": [],
+  "reused": true,
   "agent": {
     "agentId": "agent_29a1151c93594fbc81dff44d9ed748c67eadc3cc7e1f406ab4",
-    "runId": "gha-48671734356-1",
+    "runId": "gha-48815806521-1",
     "sessions": [
       {
-        "task": "official-format",
+        "task": "check-receipt",
         "status": "completed",
-        "sessionId": "sess_09d9998bcff172c9806b1b34530b588195b7a660e01561e5a0",
-        "turnId": "turn_09d9998bcff172c9806b1b34530b648195abf64dc2c8db90b1",
+        "sessionId": "sess_072ffea57b04e4c1806b1c19028808819792626e1fa09f0cc5",
+        "turnId": "turn_072ffea57b04e4c1806b1c190288148197b3bd3e0de348dae0",
         "usage": null,
         "model": "gpt-6-luna"
       }
